@@ -1,0 +1,31 @@
+/* Duskline page shell: the lake canvas centred on a deep-water backdrop. */
+* { box-sizing: border-box; }
+html, body {
+  margin: 0;
+  min-height: 100%;
+  background: radial-gradient(120% 90% at 50% 0%, #17384a 0%, #0b2233 55%, #06141f 100%);
+  font-family: Georgia, "Times New Roman", serif;
+}
+#stage {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 18px;
+}
+#lake {
+  width: min(1280px, 98vw);
+  height: auto;
+  border-radius: 14px;
+  box-shadow: 0 24px 70px rgba(0, 0, 0, 0.55), 0 0 0 1px rgba(255, 214, 150, 0.16);
+  cursor: pointer;
+  touch-action: none;
+  user-select: none;
+  -webkit-user-select: none;
+}
+#fallback {
+  color: #cfe3ee;
+  font-size: 15px;
+  margin: 12px 0 0;
+}
